@@ -1,0 +1,17 @@
+name = "ultg-malang-super-app"
+main = "worker.js"
+compatibility_date = "2026-12-11"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ultg-malang-db"
+database_id = "ISI_DATABASE_ID_SETELAH_MEMBUAT_D1"
+
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "ultg-malang-dokumentasi"
