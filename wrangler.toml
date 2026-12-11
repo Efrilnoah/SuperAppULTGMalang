@@ -1,4 +1,4 @@
-name = "ultg-malang-super-app"
+name = "superappultgmalang"
 main = "worker.js"
 compatibility_date = "2026-12-11"
 
@@ -10,4 +10,4 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "ultg-malang-db"
-database_id = "9a2f468e"
+database_id = "9a2f468e-8f12-4b54-9fad-29a4a2b2639a"
