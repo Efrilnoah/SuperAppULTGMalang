@@ -10,7 +10,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "ultg-malang-db"
-database_id = "ISI_DATABASE_ID_SETELAH_MEMBUAT_D1"
+database_id = "9a2f468e"
 
 [[r2_buckets]]
 binding = "PHOTOS"
